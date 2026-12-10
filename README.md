@@ -42,8 +42,6 @@ I like taking an idea from a rough sketch to something people can actually useâ€
 
 ![GitHub followers](https://img.shields.io/github/followers/harshmaurya140-tech?style=for-the-badge&label=Followers&color=5277a3) ![Stars on Incognix](https://img.shields.io/github/stars/harshmaurya140-tech/HACKDAY?style=for-the-badge&label=Incognix%20stars&color=806a9b)
 
-![GitHub contribution graph](https://ghchart.rshah.org/8094b3/harshmaurya140-tech)
-
 ### Beyond the code
 
 I write stories, scripts and copy, and I enjoy making complex ideas easier to understand. Iâ€™m open to **internships, freelance work and collaborations** across development and creative projects.
