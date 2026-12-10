@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**harshmaurya140-tech/harshmaurya140-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I’m Harsh 👋
 
-Here are some ideas to get you started:
+### Developer · AI/ML student · Writer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**I turn curiosity into useful products and stories worth sharing.**
+
+[LinkedIn](https://www.linkedin.com/in/harsh-maurya-991023375/) &nbsp;•&nbsp; [Writing portfolio](https://abyssinian-cod-a10.notion.site/HARSH-MAURYA-42a8dc5ba2538049a609e0a800ce8b3e) &nbsp;•&nbsp; [Substack](https://harshuu621460.substack.com/)
+
+</div>
+
+---
+
+### A little about me
+
+I’m a B.Tech CSE (AI & ML) student at **Newton School of Technology** who enjoys building thoughtful digital experiences. My interests span full-stack development, local-first AI, privacy and storytelling.
+
+I like taking an idea from a rough sketch to something people can actually use—and explaining the thinking behind it along the way.
+
+### Selected work
+
+🔒 **[Incognix](https://github.com/harshmaurya140-tech/HACKDAY)** — An experimental browser extension exploring privacy-conscious prompting for AI conversations.
+
+🧩 **[incognix-core](https://github.com/harshmaurya140-tech/incognix-core)** — A local-first JavaScript engine for detecting and reversibly redacting sensitive information.
+
+🎨 **[Portfolio](https://github.com/harshmaurya140-tech/Portfolio)** — A home for experiments in presenting my work on the web.
+
+### What I enjoy working with
+
+`JavaScript` &nbsp; `TypeScript` &nbsp; `Python` &nbsp; `Web development` &nbsp; `AI/ML`
+
+### Beyond the code
+
+I write stories, scripts and copy, and I enjoy making complex ideas easier to understand. I’m open to **internships, freelance work and collaborations** across development and creative projects.
+
+💬 **Let’s connect:** [LinkedIn](https://www.linkedin.com/in/harsh-maurya-991023375/) · [Read my writing](https://harshuu621460.substack.com/)
