@@ -36,6 +36,10 @@ I like taking an idea from a rough sketch to something people can actually useâ€
 
 ### GitHub activity
 
+![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=harshmaurya140-tech&show_icons=true&theme=github_dark&hide_border=true)
+
+![GitHub contribution streak statistics](https://streak-stats.demolab.com?user=harshmaurya140-tech&theme=github-dark-blue&hide_border=true)
+
 ![GitHub followers](https://img.shields.io/github/followers/harshmaurya140-tech?style=for-the-badge&label=Followers&color=5277a3) ![Stars on Incognix](https://img.shields.io/github/stars/harshmaurya140-tech/HACKDAY?style=for-the-badge&label=Incognix%20stars&color=806a9b)
 
 ![GitHub contribution graph](https://ghchart.rshah.org/8094b3/harshmaurya140-tech)
