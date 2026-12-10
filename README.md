@@ -1,3 +1,5 @@
+![A glowing neon portal above a digital ocean](./profile-banner.png)
+
 <div align="center">
 
 # Hey, I’m Harsh 👋
