@@ -1,4 +1,4 @@
-![A glowing neon portal above a digital ocean](./profile-banner.png)
+![Misty mountains at dusk](./profile-banner-subtle.png)
 
 <div align="center">
 
@@ -33,6 +33,12 @@ I like taking an idea from a rough sketch to something people can actually use�
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 **Interests:** Web development · AI/ML · Privacy
+
+### GitHub activity
+
+![GitHub followers](https://img.shields.io/github/followers/harshmaurya140-tech?style=for-the-badge&label=Followers&color=5277a3) ![Stars on Incognix](https://img.shields.io/github/stars/harshmaurya140-tech/HACKDAY?style=for-the-badge&label=Incognix%20stars&color=806a9b)
+
+![GitHub contribution graph](https://ghchart.rshah.org/8094b3/harshmaurya140-tech)
 
 ### Beyond the code
 
