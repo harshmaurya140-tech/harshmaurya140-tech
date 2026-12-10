@@ -24,7 +24,7 @@ I like taking an idea from a rough sketch to something people can actually use�
 
 🧩 **[incognix-core](https://github.com/harshmaurya140-tech/incognix-core)** — A local-first JavaScript engine for detecting and reversibly redacting sensitive information.
 
-🎨 **[Portfolio project](https://github.com/harshmaurya140-tech/Portfolio)** — A React and TypeScript portfolio site. [Visit the live portfolio](https://portfolio-lac-nu-23.vercel.app/).
+✍️ **[Writing portfolio](https://abyssinian-cod-a10.notion.site/HARSH-MAURYA-42a8dc5ba2538049a609e0a800ce8b3e)** — Explore my writing and creative work.
 
 ### What I enjoy working with
 
